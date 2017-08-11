@@ -54,7 +54,7 @@ The tool should have three basic functions:
 3. automatically do the vulnerability scanning job and generate a report
 
 ### TimeTable
-|Week       |Content              |
+|Week                  |Content              |
 |-----------|---------------------|
 |1 - 4|learn penetration testing & find and learn some open source vulnerability scanners
 |5|design the software in detail|
